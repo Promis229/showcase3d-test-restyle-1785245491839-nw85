@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "slug": "test-restyle-1785245491839",
+  "ownerId": null,
+  "productName": "Test Restyle 1785245491839",
+  "whatsapp": null,
+  "style": "apple",
+  "createdAt": "2026-07-28T13:31:31.839Z",
+  "updatedAt": "2026-07-28T13:31:40.600Z",
+  "steps": {
+    "analyze": {
+      "status": "done",
+      "at": "2026-07-28T13:31:31.841Z",
+      "durationMs": 0
+    },
+    "logo": {
+      "status": "done",
+      "at": "2026-07-28T13:31:31.842Z",
+      "durationMs": 0
+    },
+    "exploded": {
+      "status": "done",
+      "at": "2026-07-28T13:31:31.842Z",
+      "durationMs": 0
+    },
+    "video": {
+      "status": "done",
+      "at": "2026-07-28T13:31:33.393Z",
+      "durationMs": 1550
+    },
+    "frames": {
+      "status": "done",
+      "at": "2026-07-28T13:31:40.532Z",
+      "durationMs": 7138
+    },
+    "palette": {
+      "status": "done",
+      "at": "2026-07-28T13:31:40.538Z",
+      "durationMs": 6
+    },
+    "build": {
+      "status": "done",
+      "at": "2026-07-28T13:31:40.574Z",
+      "durationMs": 35
+    },
+    "deploy": {
+      "status": "done",
+      "at": "2026-07-28T13:31:40.600Z",
+      "durationMs": 25
+    }
+  },
+  "analysis": null,
+  "palette": {
+    "accent": "#eaab74",
+    "bg": "#0a0a0f",
+    "text": "#f5f5f7",
+    "raw": {
+      "byFrequency": [
+        "#a95e2c",
+        "#c37742",
+        "#b96833",
+        "#be6e39",
+        "#94572e"
+      ],
+      "bySaturation": [
+        "#eaab74",
+        "#e1a46f",
+        "#dd9f6a",
+        "#8a4a22",
+        "#a95e2c"
+      ]
+    },
+    "contrastTextBg": 18.14
+  },
+  "deploy": null,
+  "github": null,
+  "costEstimateUsd": 0
+}
